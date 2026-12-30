@@ -26,10 +26,6 @@ The project transforms the IBM Telco Customer Churn dataset into a reproducible,
 - [Model Training & Hyperparameter Tuning](#model-training--hyperparameter-tuning)
 - [Evaluation Results](#evaluation-results)
 - [Error Analysis](#error-analysis)
-- [Running Locally](#running-locally)
-- [Screenshots](#screenshots)
-- [Testing](#testing)
-- [Limitations & Future Improvements](#limitations--future-improvements)
 
 ---
 
