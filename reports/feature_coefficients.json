@@ -1,0 +1,430 @@
+{
+  "intercept": -0.4735,
+  "n_features_encoded": 46,
+  "top_churn_increasing": [
+    {
+      "feature": "cat__InternetService_Fiber optic",
+      "label": "Internet: Fiber optic",
+      "coefficient": 1.1422,
+      "odds_ratio": 3.1335
+    },
+    {
+      "feature": "num__TotalCharges",
+      "label": "Total Charges",
+      "coefficient": 0.576,
+      "odds_ratio": 1.7788
+    },
+    {
+      "feature": "cat__Contract_Month-to-month",
+      "label": "Contract: Month-to-month",
+      "coefficient": 0.5609,
+      "odds_ratio": 1.7523
+    },
+    {
+      "feature": "cat__StreamingMovies_Yes",
+      "label": "Streaming Movies: Yes",
+      "coefficient": 0.4469,
+      "odds_ratio": 1.5635
+    },
+    {
+      "feature": "cat__StreamingTV_Yes",
+      "label": "Streaming TV: Yes",
+      "coefficient": 0.4468,
+      "odds_ratio": 1.5634
+    },
+    {
+      "feature": "cat__MultipleLines_Yes",
+      "label": "Multiple Lines: Yes",
+      "coefficient": 0.2822,
+      "odds_ratio": 1.3261
+    },
+    {
+      "feature": "cat__PaymentMethod_Electronic check",
+      "label": "Payment: Electronic check",
+      "coefficient": 0.1832,
+      "odds_ratio": 1.2011
+    },
+    {
+      "feature": "cat__DeviceProtection_Yes",
+      "label": "Device Protection: Yes",
+      "coefficient": 0.1803,
+      "odds_ratio": 1.1975
+    },
+    {
+      "feature": "cat__OnlineSecurity_No",
+      "label": "Online Security: No",
+      "coefficient": 0.1458,
+      "odds_ratio": 1.157
+    },
+    {
+      "feature": "cat__TechSupport_No",
+      "label": "Tech Support: No",
+      "coefficient": 0.1197,
+      "odds_ratio": 1.1272
+    },
+    {
+      "feature": "cat__OnlineBackup_Yes",
+      "label": "Online Backup: Yes",
+      "coefficient": 0.1119,
+      "odds_ratio": 1.1184
+    },
+    {
+      "feature": "cat__OnlineBackup_No",
+      "label": "Online Backup: No",
+      "coefficient": 0.0222,
+      "odds_ratio": 1.0225
+    }
+  ],
+  "top_churn_reducing": [
+    {
+      "feature": "num__MonthlyCharges",
+      "label": "Monthly Charges",
+      "coefficient": -1.6366,
+      "odds_ratio": 0.1946
+    },
+    {
+      "feature": "num__tenure",
+      "label": "Tenure (months)",
+      "coefficient": -1.2989,
+      "odds_ratio": 0.2728
+    },
+    {
+      "feature": "cat__InternetService_DSL",
+      "label": "Internet: DSL",
+      "coefficient": -1.008,
+      "odds_ratio": 0.365
+    },
+    {
+      "feature": "cat__Contract_Two year",
+      "label": "Contract: Two year",
+      "coefficient": -0.7986,
+      "odds_ratio": 0.45
+    },
+    {
+      "feature": "cat__InternetService_No",
+      "label": "Internet: No",
+      "coefficient": -0.5084,
+      "odds_ratio": 0.6015
+    },
+    {
+      "feature": "cat__OnlineSecurity_No internet service",
+      "label": "Online Security: No internet service",
+      "coefficient": -0.5084,
+      "odds_ratio": 0.6015
+    },
+    {
+      "feature": "cat__OnlineBackup_No internet service",
+      "label": "Online Backup: No internet service",
+      "coefficient": -0.5084,
+      "odds_ratio": 0.6015
+    },
+    {
+      "feature": "cat__DeviceProtection_No internet service",
+      "label": "Device Protection: No internet service",
+      "coefficient": -0.5084,
+      "odds_ratio": 0.6015
+    },
+    {
+      "feature": "cat__TechSupport_No internet service",
+      "label": "Tech Support: No internet service",
+      "coefficient": -0.5084,
+      "odds_ratio": 0.6015
+    },
+    {
+      "feature": "cat__StreamingTV_No internet service",
+      "label": "Streaming TV: No internet service",
+      "coefficient": -0.5084,
+      "odds_ratio": 0.6015
+    },
+    {
+      "feature": "cat__StreamingMovies_No internet service",
+      "label": "Streaming Movies: No internet service",
+      "coefficient": -0.5084,
+      "odds_ratio": 0.6015
+    },
+    {
+      "feature": "cat__PhoneService_No",
+      "label": "Phone Service: No",
+      "coefficient": -0.3833,
+      "odds_ratio": 0.6816
+    }
+  ],
+  "all_coefficients": [
+    {
+      "feature": "num__MonthlyCharges",
+      "label": "Monthly Charges",
+      "coefficient": -1.6366,
+      "odds_ratio": 0.1946
+    },
+    {
+      "feature": "num__tenure",
+      "label": "Tenure (months)",
+      "coefficient": -1.2989,
+      "odds_ratio": 0.2728
+    },
+    {
+      "feature": "cat__InternetService_Fiber optic",
+      "label": "Internet: Fiber optic",
+      "coefficient": 1.1422,
+      "odds_ratio": 3.1335
+    },
+    {
+      "feature": "cat__InternetService_DSL",
+      "label": "Internet: DSL",
+      "coefficient": -1.008,
+      "odds_ratio": 0.365
+    },
+    {
+      "feature": "cat__Contract_Two year",
+      "label": "Contract: Two year",
+      "coefficient": -0.7986,
+      "odds_ratio": 0.45
+    },
+    {
+      "feature": "num__TotalCharges",
+      "label": "Total Charges",
+      "coefficient": 0.576,
+      "odds_ratio": 1.7788
+    },
+    {
+      "feature": "cat__Contract_Month-to-month",
+      "label": "Contract: Month-to-month",
+      "coefficient": 0.5609,
+      "odds_ratio": 1.7523
+    },
+    {
+      "feature": "cat__InternetService_No",
+      "label": "Internet: No",
+      "coefficient": -0.5084,
+      "odds_ratio": 0.6015
+    },
+    {
+      "feature": "cat__OnlineSecurity_No internet service",
+      "label": "Online Security: No internet service",
+      "coefficient": -0.5084,
+      "odds_ratio": 0.6015
+    },
+    {
+      "feature": "cat__OnlineBackup_No internet service",
+      "label": "Online Backup: No internet service",
+      "coefficient": -0.5084,
+      "odds_ratio": 0.6015
+    },
+    {
+      "feature": "cat__DeviceProtection_No internet service",
+      "label": "Device Protection: No internet service",
+      "coefficient": -0.5084,
+      "odds_ratio": 0.6015
+    },
+    {
+      "feature": "cat__TechSupport_No internet service",
+      "label": "Tech Support: No internet service",
+      "coefficient": -0.5084,
+      "odds_ratio": 0.6015
+    },
+    {
+      "feature": "cat__StreamingTV_No internet service",
+      "label": "Streaming TV: No internet service",
+      "coefficient": -0.5084,
+      "odds_ratio": 0.6015
+    },
+    {
+      "feature": "cat__StreamingMovies_No internet service",
+      "label": "Streaming Movies: No internet service",
+      "coefficient": -0.5084,
+      "odds_ratio": 0.6015
+    },
+    {
+      "feature": "cat__StreamingMovies_Yes",
+      "label": "Streaming Movies: Yes",
+      "coefficient": 0.4469,
+      "odds_ratio": 1.5635
+    },
+    {
+      "feature": "cat__StreamingTV_Yes",
+      "label": "Streaming TV: Yes",
+      "coefficient": 0.4468,
+      "odds_ratio": 1.5634
+    },
+    {
+      "feature": "cat__PhoneService_No",
+      "label": "Phone Service: No",
+      "coefficient": -0.3833,
+      "odds_ratio": 0.6816
+    },
+    {
+      "feature": "cat__MultipleLines_No phone service",
+      "label": "Multiple Lines: No phone service",
+      "coefficient": -0.3833,
+      "odds_ratio": 0.6816
+    },
+    {
+      "feature": "cat__PaperlessBilling_No",
+      "label": "Paperless Billing: No",
+      "coefficient": -0.3725,
+      "odds_ratio": 0.689
+    },
+    {
+      "feature": "cat__StreamingTV_No",
+      "label": "Streaming TV: No",
+      "coefficient": -0.3127,
+      "odds_ratio": 0.7315
+    },
+    {
+      "feature": "cat__StreamingMovies_No",
+      "label": "Streaming Movies: No",
+      "coefficient": -0.3127,
+      "odds_ratio": 0.7314
+    },
+    {
+      "feature": "cat__Dependents_Yes",
+      "label": "Dependents: Yes",
+      "coefficient": -0.3009,
+      "odds_ratio": 0.7401
+    },
+    {
+      "feature": "cat__MultipleLines_Yes",
+      "label": "Multiple Lines: Yes",
+      "coefficient": 0.2822,
+      "odds_ratio": 1.3261
+    },
+    {
+      "feature": "cat__MultipleLines_No",
+      "label": "Multiple Lines: No",
+      "coefficient": -0.2731,
+      "odds_ratio": 0.761
+    },
+    {
+      "feature": "cat__SeniorCitizen_0",
+      "label": "Senior Citizen: No",
+      "coefficient": -0.2594,
+      "odds_ratio": 0.7715
+    },
+    {
+      "feature": "cat__PaymentMethod_Credit card (automatic)",
+      "label": "Payment: Credit card (automatic)",
+      "coefficient": -0.2302,
+      "odds_ratio": 0.7944
+    },
+    {
+      "feature": "cat__PaymentMethod_Bank transfer (automatic)",
+      "label": "Payment: Bank transfer (automatic)",
+      "coefficient": -0.2005,
+      "odds_ratio": 0.8184
+    },
+    {
+      "feature": "cat__Partner_No",
+      "label": "Partner: No",
+      "coefficient": -0.1992,
+      "odds_ratio": 0.8194
+    },
+    {
+      "feature": "cat__gender_Female",
+      "label": "Gender: Female",
+      "coefficient": -0.1988,
+      "odds_ratio": 0.8198
+    },
+    {
+      "feature": "cat__PaymentMethod_Electronic check",
+      "label": "Payment: Electronic check",
+      "coefficient": 0.1832,
+      "odds_ratio": 1.2011
+    },
+    {
+      "feature": "cat__DeviceProtection_Yes",
+      "label": "Device Protection: Yes",
+      "coefficient": 0.1803,
+      "odds_ratio": 1.1975
+    },
+    {
+      "feature": "cat__gender_Male",
+      "label": "Gender: Male",
+      "coefficient": -0.1754,
+      "odds_ratio": 0.8391
+    },
+    {
+      "feature": "cat__Partner_Yes",
+      "label": "Partner: Yes",
+      "coefficient": -0.1749,
+      "odds_ratio": 0.8395
+    },
+    {
+      "feature": "cat__OnlineSecurity_No",
+      "label": "Online Security: No",
+      "coefficient": 0.1458,
+      "odds_ratio": 1.157
+    },
+    {
+      "feature": "cat__Contract_One year",
+      "label": "Contract: One year",
+      "coefficient": -0.1365,
+      "odds_ratio": 0.8724
+    },
+    {
+      "feature": "cat__PaymentMethod_Mailed check",
+      "label": "Payment: Mailed check",
+      "coefficient": -0.1267,
+      "odds_ratio": 0.881
+    },
+    {
+      "feature": "cat__TechSupport_No",
+      "label": "Tech Support: No",
+      "coefficient": 0.1197,
+      "odds_ratio": 1.1272
+    },
+    {
+      "feature": "cat__SeniorCitizen_1",
+      "label": "Senior Citizen: Yes",
+      "coefficient": -0.1148,
+      "odds_ratio": 0.8916
+    },
+    {
+      "feature": "cat__OnlineBackup_Yes",
+      "label": "Online Backup: Yes",
+      "coefficient": 0.1119,
+      "odds_ratio": 1.1184
+    },
+    {
+      "feature": "cat__Dependents_No",
+      "label": "Dependents: No",
+      "coefficient": -0.0732,
+      "odds_ratio": 0.9294
+    },
+    {
+      "feature": "cat__DeviceProtection_No",
+      "label": "Device Protection: No",
+      "coefficient": -0.0461,
+      "odds_ratio": 0.955
+    },
+    {
+      "feature": "cat__OnlineBackup_No",
+      "label": "Online Backup: No",
+      "coefficient": 0.0222,
+      "odds_ratio": 1.0225
+    },
+    {
+      "feature": "cat__TechSupport_Yes",
+      "label": "Tech Support: Yes",
+      "coefficient": 0.0144,
+      "odds_ratio": 1.0145
+    },
+    {
+      "feature": "cat__OnlineSecurity_Yes",
+      "label": "Online Security: Yes",
+      "coefficient": -0.0116,
+      "odds_ratio": 0.9884
+    },
+    {
+      "feature": "cat__PhoneService_Yes",
+      "label": "Phone Service: Yes",
+      "coefficient": 0.0091,
+      "odds_ratio": 1.0092
+    },
+    {
+      "feature": "cat__PaperlessBilling_Yes",
+      "label": "Paperless Billing: Yes",
+      "coefficient": -0.0017,
+      "odds_ratio": 0.9983
+    }
+  ]
+}

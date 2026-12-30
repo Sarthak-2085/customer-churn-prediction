@@ -1,0 +1,393 @@
+{
+  "total_test_samples": 1409,
+  "outcome_summary": {
+    "TP": {
+      "count": 209,
+      "share_pct": 14.83,
+      "tenure_mean": 9.82,
+      "tenure_median": 4.0,
+      "MonthlyCharges_mean": 78.69,
+      "MonthlyCharges_median": 79.85,
+      "TotalCharges_mean": 855.7,
+      "TotalCharges_median": 324.3,
+      "AvgMonthlyCharge_mean": 78.75,
+      "AvgMonthlyCharge_median": 80.05,
+      "ServiceCount_mean": 1.4,
+      "ServiceCount_median": 1.0,
+      "churn_prob_mean": 0.65,
+      "churn_prob_median": 0.66
+    },
+    "TN": {
+      "count": 926,
+      "share_pct": 65.72,
+      "tenure_mean": 40.4,
+      "tenure_median": 43.0,
+      "MonthlyCharges_mean": 58.64,
+      "MonthlyCharges_median": 59.05,
+      "TotalCharges_mean": 2650.6,
+      "TotalCharges_median": 1783.45,
+      "AvgMonthlyCharge_mean": 58.65,
+      "AvgMonthlyCharge_median": 58.75,
+      "ServiceCount_mean": 2.14,
+      "ServiceCount_median": 2.0,
+      "churn_prob_mean": 0.14,
+      "churn_prob_median": 0.08
+    },
+    "FP": {
+      "count": 109,
+      "share_pct": 7.74,
+      "tenure_mean": 12.89,
+      "tenure_median": 8.0,
+      "MonthlyCharges_mean": 80.64,
+      "MonthlyCharges_median": 80.0,
+      "TotalCharges_mean": 1132.08,
+      "TotalCharges_median": 632.2,
+      "AvgMonthlyCharge_mean": 80.32,
+      "AvgMonthlyCharge_median": 81.39,
+      "ServiceCount_mean": 1.46,
+      "ServiceCount_median": 1.0,
+      "churn_prob_mean": 0.63,
+      "churn_prob_median": 0.61
+    },
+    "FN": {
+      "count": 165,
+      "share_pct": 11.71,
+      "tenure_mean": 24.88,
+      "tenure_median": 18.0,
+      "MonthlyCharges_mean": 65.27,
+      "MonthlyCharges_median": 61.45,
+      "TotalCharges_mean": 2091.08,
+      "TotalCharges_median": 1270.2,
+      "AvgMonthlyCharge_mean": 65.12,
+      "AvgMonthlyCharge_median": 61.23,
+      "ServiceCount_mean": 1.98,
+      "ServiceCount_median": 2.0,
+      "churn_prob_mean": 0.28,
+      "churn_prob_median": 0.27
+    }
+  },
+  "borderline_040_060": {
+    "count": 234,
+    "share_pct": 16.61,
+    "error_count": 89,
+    "error_rate": 38.03
+  },
+  "segment_errors": {
+    "Contract": [
+      {
+        "segment": "Month-to-month",
+        "count": 773,
+        "actual_churn_rate": 42.56,
+        "tp": 209,
+        "tn": 335,
+        "fp": 109,
+        "fn": 120,
+        "error_rate": 29.62,
+        "fp_rate": 24.55,
+        "fn_rate": 36.47
+      },
+      {
+        "segment": "One year",
+        "count": 300,
+        "actual_churn_rate": 12.0,
+        "tp": 0,
+        "tn": 264,
+        "fp": 0,
+        "fn": 36,
+        "error_rate": 12.0,
+        "fp_rate": 0.0,
+        "fn_rate": 100.0
+      },
+      {
+        "segment": "Two year",
+        "count": 336,
+        "actual_churn_rate": 2.68,
+        "tp": 0,
+        "tn": 327,
+        "fp": 0,
+        "fn": 9,
+        "error_rate": 2.68,
+        "fp_rate": 0.0,
+        "fn_rate": 100.0
+      }
+    ],
+    "TenureGroup": [
+      {
+        "segment": "0-12",
+        "count": 449,
+        "actual_churn_rate": 47.88,
+        "tp": 144,
+        "tn": 166,
+        "fp": 68,
+        "fn": 71,
+        "error_rate": 30.96,
+        "fp_rate": 29.06,
+        "fn_rate": 33.02
+      },
+      {
+        "segment": "13-24",
+        "count": 206,
+        "actual_churn_rate": 29.13,
+        "tp": 39,
+        "tn": 121,
+        "fp": 25,
+        "fn": 21,
+        "error_rate": 22.33,
+        "fp_rate": 17.12,
+        "fn_rate": 35.0
+      },
+      {
+        "segment": "25-48",
+        "count": 304,
+        "actual_churn_rate": 21.05,
+        "tp": 24,
+        "tn": 224,
+        "fp": 16,
+        "fn": 40,
+        "error_rate": 18.42,
+        "fp_rate": 6.67,
+        "fn_rate": 62.5
+      },
+      {
+        "segment": "49-60",
+        "count": 174,
+        "actual_churn_rate": 10.92,
+        "tp": 2,
+        "tn": 155,
+        "fp": 0,
+        "fn": 17,
+        "error_rate": 9.77,
+        "fp_rate": 0.0,
+        "fn_rate": 89.47
+      },
+      {
+        "segment": "61-72",
+        "count": 276,
+        "actual_churn_rate": 5.8,
+        "tp": 0,
+        "tn": 260,
+        "fp": 0,
+        "fn": 16,
+        "error_rate": 5.8,
+        "fp_rate": 0.0,
+        "fn_rate": 100.0
+      }
+    ],
+    "InternetService": [
+      {
+        "segment": "Fiber optic",
+        "count": 613,
+        "actual_churn_rate": 41.11,
+        "tp": 183,
+        "tn": 263,
+        "fp": 98,
+        "fn": 69,
+        "error_rate": 27.24,
+        "fp_rate": 27.15,
+        "fn_rate": 27.38
+      },
+      {
+        "segment": "DSL",
+        "count": 484,
+        "actual_churn_rate": 20.04,
+        "tp": 26,
+        "tn": 376,
+        "fp": 11,
+        "fn": 71,
+        "error_rate": 16.94,
+        "fp_rate": 2.84,
+        "fn_rate": 73.2
+      },
+      {
+        "segment": "No",
+        "count": 312,
+        "actual_churn_rate": 8.01,
+        "tp": 0,
+        "tn": 287,
+        "fp": 0,
+        "fn": 25,
+        "error_rate": 8.01,
+        "fp_rate": 0.0,
+        "fn_rate": 100.0
+      }
+    ],
+    "PaymentMethod": [
+      {
+        "segment": "Electronic check",
+        "count": 474,
+        "actual_churn_rate": 43.46,
+        "tp": 152,
+        "tn": 192,
+        "fp": 76,
+        "fn": 54,
+        "error_rate": 27.43,
+        "fp_rate": 28.36,
+        "fn_rate": 26.21
+      },
+      {
+        "segment": "Mailed check",
+        "count": 326,
+        "actual_churn_rate": 18.4,
+        "tp": 16,
+        "tn": 251,
+        "fp": 15,
+        "fn": 44,
+        "error_rate": 18.1,
+        "fp_rate": 5.64,
+        "fn_rate": 73.33
+      },
+      {
+        "segment": "Bank transfer (automatic)",
+        "count": 300,
+        "actual_churn_rate": 19.0,
+        "tp": 20,
+        "tn": 235,
+        "fp": 8,
+        "fn": 37,
+        "error_rate": 15.0,
+        "fp_rate": 3.29,
+        "fn_rate": 64.91
+      },
+      {
+        "segment": "Credit card (automatic)",
+        "count": 309,
+        "actual_churn_rate": 16.5,
+        "tp": 21,
+        "tn": 248,
+        "fp": 10,
+        "fn": 30,
+        "error_rate": 12.94,
+        "fp_rate": 3.88,
+        "fn_rate": 58.82
+      }
+    ],
+    "SeniorStatus": [
+      {
+        "segment": "Senior",
+        "count": 222,
+        "actual_churn_rate": 44.14,
+        "tp": 64,
+        "tn": 95,
+        "fp": 29,
+        "fn": 34,
+        "error_rate": 28.38,
+        "fp_rate": 23.39,
+        "fn_rate": 34.69
+      },
+      {
+        "segment": "Non-Senior",
+        "count": 1187,
+        "actual_churn_rate": 23.25,
+        "tp": 145,
+        "tn": 831,
+        "fp": 80,
+        "fn": 131,
+        "error_rate": 17.78,
+        "fp_rate": 8.78,
+        "fn_rate": 47.46
+      }
+    ],
+    "OnlineSecurity": [
+      {
+        "segment": "No",
+        "count": 701,
+        "actual_churn_rate": 41.08,
+        "tp": 200,
+        "tn": 310,
+        "fp": 103,
+        "fn": 88,
+        "error_rate": 27.25,
+        "fp_rate": 24.94,
+        "fn_rate": 30.56
+      },
+      {
+        "segment": "Yes",
+        "count": 396,
+        "actual_churn_rate": 15.4,
+        "tp": 9,
+        "tn": 329,
+        "fp": 6,
+        "fn": 52,
+        "error_rate": 14.65,
+        "fp_rate": 1.79,
+        "fn_rate": 85.25
+      },
+      {
+        "segment": "No internet service",
+        "count": 312,
+        "actual_churn_rate": 8.01,
+        "tp": 0,
+        "tn": 287,
+        "fp": 0,
+        "fn": 25,
+        "error_rate": 8.01,
+        "fp_rate": 0.0,
+        "fn_rate": 100.0
+      }
+    ],
+    "TechSupport": [
+      {
+        "segment": "No",
+        "count": 702,
+        "actual_churn_rate": 41.17,
+        "tp": 195,
+        "tn": 318,
+        "fp": 95,
+        "fn": 94,
+        "error_rate": 26.92,
+        "fp_rate": 23.0,
+        "fn_rate": 32.53
+      },
+      {
+        "segment": "Yes",
+        "count": 395,
+        "actual_churn_rate": 15.19,
+        "tp": 14,
+        "tn": 321,
+        "fp": 14,
+        "fn": 46,
+        "error_rate": 15.19,
+        "fp_rate": 4.18,
+        "fn_rate": 76.67
+      },
+      {
+        "segment": "No internet service",
+        "count": 312,
+        "actual_churn_rate": 8.01,
+        "tp": 0,
+        "tn": 287,
+        "fp": 0,
+        "fn": 25,
+        "error_rate": 8.01,
+        "fp_rate": 0.0,
+        "fn_rate": 100.0
+      }
+    ],
+    "PaperlessBilling": [
+      {
+        "segment": "Yes",
+        "count": 840,
+        "actual_churn_rate": 32.62,
+        "tp": 175,
+        "tn": 477,
+        "fp": 89,
+        "fn": 99,
+        "error_rate": 22.38,
+        "fp_rate": 15.72,
+        "fn_rate": 36.13
+      },
+      {
+        "segment": "No",
+        "count": 569,
+        "actual_churn_rate": 17.57,
+        "tp": 34,
+        "tn": 449,
+        "fp": 20,
+        "fn": 66,
+        "error_rate": 15.11,
+        "fp_rate": 4.26,
+        "fn_rate": 66.0
+      }
+    ]
+  }
+}
