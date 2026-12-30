@@ -1,5 +1,12 @@
 # ChurnIQ — Customer Churn Prediction & Retention Intelligence
 
+[![Live App](https://img.shields.io/badge/Live%20Demo-ChurnIQ%20App-1F6E6C?style=for-the-badge&logo=streamlit&logoColor=white)](https://customer-churniq-sarthak.streamlit.app/)
+[![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-Logistic%20Regression-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
+
+> **Live Dashboard:** [https://customer-churniq-sarthak.streamlit.app/](https://customer-churniq-sarthak.streamlit.app/)
+> *(Hosted on Streamlit Community Cloud — if the app was sleeping due to inactivity, allow ~15–20 seconds for it to wake up.)*
+
 An end-to-end, production-ready Customer Churn Prediction system built with **Python**, **scikit-learn (Logistic Regression)**, **Plotly**, and **Streamlit**.
 
 The project transforms the IBM Telco Customer Churn dataset into a reproducible, leak-free ML pipeline, generates quantitative evaluation and error-analysis reports, and serves predictions and insights through **ChurnIQ** — an interactive retention analytics dashboard.
@@ -34,8 +41,8 @@ ChurnIQ covers the full machine learning lifecycle:
 - **Reproducible ML Pipeline:** Stratified 80/20 split, leak-free `ColumnTransformer` + `Pipeline`, engineered feature ablation, and 5-fold stratified `GridSearchCV` tuning for Logistic Regression.
 - **Honest Model Selection:** The held-out test set (1,409 records) remains completely untouched until final evaluation. Model and feature-set selection use cross-validation ROC-AUC only.
 - **Interpretability & Error Analysis:** Exact log-odds risk driver contributions per customer, global standardized coefficients, out-of-fold threshold trade-off analysis, and segment-level FP/FN diagnostics.
-- **Interactive Dashboard:** A 5-page Streamlit application (`ChurnIQ`) featuring a warm-neutral, minimal SaaS interface powered by Plotly and live JSON/joblib artifacts — zero hardcoded metrics.
-- **Automated Tests:** `pytest` suite covering cleaning, missing values, feature engineering, model persistence, prediction validation, batch scoring, and Streamlit smoke rendering.
+- **Interactive Dashboard:** A 5-page Streamlit application (`ChurnIQ`) featuring a warm-neutral, minimal SaaS interface powered by Plotly, **global sidebar CSV upload & batch scoring**, and live JSON/joblib artifacts — zero hardcoded metrics.
+- **Automated Tests:** 13 `pytest` tests covering cleaning, missing values, feature engineering, model persistence, prediction validation, raw CSV batch scoring, and Streamlit smoke rendering.
 
 ---
 
@@ -263,6 +270,13 @@ Key observed error patterns:
 
 ---
 
+## Live Deployment
+
+- **App URL:** [https://customer-churniq-sarthak.streamlit.app/](https://customer-churniq-sarthak.streamlit.app/)
+- **Repository:** [https://github.com/Sarthak-2085/customer-churn-prediction](https://github.com/Sarthak-2085/customer-churn-prediction)
+- **Platform:** Streamlit Community Cloud (Python `3.12`, entrypoint `app/streamlit_app.py`)
+- **CSV Upload Support:** Upload any `.csv` with the 19 required customer feature columns from the sidebar (`Data Source`) or under **Churn Prediction → Batch CSV Scoring** to clean and score rows instantly using the saved model (does not retrain in the browser).
+
 ## Running Locally
 
 From the project root on Windows PowerShell:
@@ -278,10 +292,10 @@ pip install -r requirements.txt
 python -m src.train
 
 # 4. Run automated tests
-pytest -v
+.\.venv\Scripts\pytest.exe -v
 
 # 5. Launch the ChurnIQ Streamlit dashboard
-streamlit run app/streamlit_app.py
+.\.venv\Scripts\streamlit.exe run app/streamlit_app.py
 ```
 
 The dashboard opens in your browser at `http://localhost:8501` and loads the saved artifacts from `models/`, `reports/`, and `data/processed/`.
@@ -331,5 +345,4 @@ Test coverage includes:
 - **Future enhancements:**
   - Benchmark tree-based models (e.g., LightGBM / Gradient Boosting / Random Forest) alongside Logistic Regression to capture non-linear feature interactions.
   - Add cost-sensitive threshold selection tied to actual customer lifetime value (CLV) and retention offer cost.
-  - Add CSV batch scoring upload inside the ChurnIQ dashboard.
   - Add probability calibration checks (reliability diagram / Brier score).
